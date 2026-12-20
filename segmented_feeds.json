@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-20T12:53:00.171218+00:00",
-  "release_tag": "segments-50627608305-1",
+  "generated_at": "2026-12-20T21:55:50.916345+00:00",
+  "release_tag": "segments-50685144428-1",
   "search": {
-    "source_offers": 5764,
+    "source_offers": 5741,
     "removed_brands": 0,
-    "removed_impressions": 458,
-    "remaining_offers": 5306,
+    "removed_impressions": 455,
+    "remaining_offers": 5286,
     "threshold": 1000,
     "excluded_ids_in_sheet": 884,
     "statistics_product_rows": 9949,
     "ignored_nonproduct_rows": 20,
-    "url": "https://github.com/Loungechill/WilliamsOliver/releases/download/segments-50627608305-1/feed_search.xml"
+    "url": "https://github.com/Loungechill/WilliamsOliver/releases/download/segments-50685144428-1/feed_search.xml"
   },
   "networks": {
-    "source_offers": 5764,
+    "source_offers": 5741,
     "removed_brands": 0,
-    "removed_impressions": 391,
-    "remaining_offers": 5373,
+    "removed_impressions": 389,
+    "remaining_offers": 5352,
     "threshold": 1000,
     "excluded_ids_in_sheet": 888,
     "statistics_product_rows": 9338,
     "ignored_nonproduct_rows": 0,
-    "url": "https://github.com/Loungechill/WilliamsOliver/releases/download/segments-50627608305-1/feed_networks.xml"
+    "url": "https://github.com/Loungechill/WilliamsOliver/releases/download/segments-50685144428-1/feed_networks.xml"
   }
 }
